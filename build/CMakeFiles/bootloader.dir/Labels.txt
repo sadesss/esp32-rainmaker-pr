@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+C:/Users/Alya/Documents/PlatformIO/Projects/rainmaker-esp32/esp-rainmaker/examples/temperature_sensor/build/CMakeFiles/bootloader
+C:/Users/Alya/Documents/PlatformIO/Projects/rainmaker-esp32/esp-rainmaker/examples/temperature_sensor/build/CMakeFiles/bootloader.rule
+C:/Users/Alya/Documents/PlatformIO/Projects/rainmaker-esp32/esp-rainmaker/examples/temperature_sensor/build/CMakeFiles/bootloader-complete.rule
+C:/Users/Alya/Documents/PlatformIO/Projects/rainmaker-esp32/esp-rainmaker/examples/temperature_sensor/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+C:/Users/Alya/Documents/PlatformIO/Projects/rainmaker-esp32/esp-rainmaker/examples/temperature_sensor/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+C:/Users/Alya/Documents/PlatformIO/Projects/rainmaker-esp32/esp-rainmaker/examples/temperature_sensor/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+C:/Users/Alya/Documents/PlatformIO/Projects/rainmaker-esp32/esp-rainmaker/examples/temperature_sensor/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+C:/Users/Alya/Documents/PlatformIO/Projects/rainmaker-esp32/esp-rainmaker/examples/temperature_sensor/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+C:/Users/Alya/Documents/PlatformIO/Projects/rainmaker-esp32/esp-rainmaker/examples/temperature_sensor/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+C:/Users/Alya/Documents/PlatformIO/Projects/rainmaker-esp32/esp-rainmaker/examples/temperature_sensor/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

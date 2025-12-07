@@ -1,0 +1,3 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DSDKCONFIG='c:\Users\Alya\Documents\PlatformIO\Projects\rainmaker-esp32\esp-rainmaker\examples\temperature_sensor\sdkconfig' -DCCACHE_ENABLE=1 C:\Users\Alya\Documents\PlatformIO\Projects\rainmaker-esp32\esp-rainmaker\examples\temperature_sensor
+ESP RainMaker Project commit: v1.7.9-6-gbf99e8d
+ESP Insights Project commit: v1.7.9-6-gbf99e8d
